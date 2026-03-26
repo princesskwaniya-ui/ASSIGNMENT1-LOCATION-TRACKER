@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">GeoSentinel</string>
+    <string name="nav_map">Radar</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_intercept">Intercept</string>
+
+    <string name="title_add">Establish Perimeter</string>
+    <string name="hint_name">Codename</string>
+    <string name="hint_lat">Latitude Axis</string>
+    <string name="hint_lng">Longitude Axis</string>
+    <string name="btn_current">Sync Current GPS</string>
+    <string name="btn_save">Activate Sentinel</string>
+</resources>

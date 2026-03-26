@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/nav_map" />
+    <item
+        android:id="@+id/nav_saved"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:title="@string/nav_vault" />
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/nav_intercept" />
+</menu>
